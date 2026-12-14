@@ -1,4 +1,4 @@
 interface:
-  display_name: "iPhone 实拍上身图"
-  short_description: "按人脸与指定服装制作生活实拍上身图，统一现场光影并验收返工"
-  default_prompt: "使用 $iphone-outfit-photo，依据我提供的人脸、服装和场景素材制作自然的 iPhone 实拍感上身图，按规则验收后交付。"
+  display_name: "iPhone 生活实拍上身图"
+  short_description: "有图按细节融合，没图也能做穿搭，未指定的人物、服装和场景随机生成"
+  default_prompt: "用 $iphone-outfit-photo 帮我做一组自然的日常穿搭照。"
